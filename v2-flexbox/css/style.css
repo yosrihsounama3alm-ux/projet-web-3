@@ -299,3 +299,103 @@ body {
     margin-top: 15px;
     font-weight: bold;
 }
+.contact {
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contact h2 {
+    text-align: center;
+    color: #1E3A8A;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #1E293B;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+
+#contact-form .btn {
+    align-self: flex-start;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+#form-feedback {
+    font-weight: bold;
+    text-align: center;
+}
+
+.dark-mode .contact {
+    background-color: #1F2937;
+}
+
+.dark-mode .contact h2 {
+    color: #93C5FD;
+}
+
+.dark-mode .form-group label {
+    color: white;
+}
+
+.dark-mode .form-group input,
+.dark-mode .form-group textarea {
+    background-color: #111827;
+    color: white;
+    border-color: #64748B;
+}
+
+@media (max-width: 600px) {
+    .contact {
+        width: 90%;
+        padding: 25px 18px;
+    }
+
+    #contact-form .btn {
+        width: 100%;
+    }
+}
