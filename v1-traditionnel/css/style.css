@@ -291,3 +291,42 @@ p {
 .filter-btn:hover {
     background-color: #256d9b;
 }
+
+/* =====================================
+   DARK MODE
+===================================== */
+
+.dark-mode {
+    background-color: #111827;
+    color: #f9fafb;
+}
+
+.dark-mode .mission,
+.dark-mode .projects {
+    color: #f9fafb;
+}
+
+.dark-mode .project-card {
+    background-color: #1f2937;
+    color: #f9fafb;
+}
+
+.dark-mode .project-card h3 {
+    color: #93c5fd;
+}
+
+.dark-mode .join {
+    background-color: #1f2937;
+}
+
+.dark-mode .form-group input,
+.dark-mode .form-group textarea {
+    background-color: #1f2937;
+    color: white;
+    border-color: #64748b;
+}
+
+.dark-mode #search-project {
+    background-color: #1f2937;
+    color: white;
+}
