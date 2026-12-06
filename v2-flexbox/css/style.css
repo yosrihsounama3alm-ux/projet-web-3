@@ -225,3 +225,77 @@ body {
         animation: none !important;
     }
 }
+
+#search-project {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    margin: 20px auto;
+    display: block;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #1E3A8A;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-btn:hover {
+    background-color: #2563EB;
+    transform: translateY(-2px);
+}
+
+.contact {
+    max-width: 750px;
+    padding: 60px 0;
+}
+
+.contact h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+#form-feedback {
+    margin-top: 15px;
+    font-weight: bold;
+}

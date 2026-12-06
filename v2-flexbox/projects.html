@@ -1,0 +1,68 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Robotique Campus - Nos Projets</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="../shared/js/script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <h1>Club Robotique Campus</h1>
+
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="projects.html">Nos projets</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button id="theme-toggle" type="button">
+                🌙 Mode nuit
+            </button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Nos Projets</h2>
+            <p>Découvrez les réalisations de notre club de robotique.</p>
+        </div>
+    </section>
+
+    <section class="projects container">
+
+        <h2>Explorez nos réalisations</h2>
+
+        <input
+            type="search"
+            id="search-project"
+            placeholder="Rechercher un projet..."
+        >
+
+        <div class="filters">
+            <button class="filter-btn" data-category="Tous">Tous</button>
+            <button class="filter-btn" data-category="Robotique">Robotique</button>
+            <button class="filter-btn" data-category="Automatisation">Automatisation</button>
+            <button class="filter-btn" data-category="Mécanique">Mécanique</button>
+        </div>
+
+        <div class="project-list" id="project-list">
+            <p>Chargement des projets...</p>
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Club Robotique Campus. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+```
