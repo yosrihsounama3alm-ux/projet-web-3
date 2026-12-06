@@ -151,3 +151,45 @@ filterButtons.forEach(button => {
 });
 
 loadProjects();
+
+const contactForm = document.getElementById("contact-form");
+
+if (contactForm) {
+
+    contactForm.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const subject = document.getElementById("subject").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        const feedback = document.getElementById("form-feedback");
+
+        if (name === "" || email === "" || subject === "" || message === "") {
+
+            feedback.textContent = "Veuillez remplir tous les champs.";
+            feedback.style.color = "red";
+
+            return;
+        }
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!emailPattern.test(email)) {
+
+            feedback.textContent = "Veuillez saisir une adresse email valide.";
+            feedback.style.color = "red";
+
+            return;
+        }
+
+        feedback.textContent = "Votre message a été validé avec succès !";
+        feedback.style.color = "green";
+
+        contactForm.reset();
+
+    });
+
+}
