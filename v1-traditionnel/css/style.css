@@ -213,6 +213,54 @@ p {
     }
 }
 
+/* =====================================
+   CONTACT FORM
+===================================== */
+
+.contact {
+    max-width: 750px;
+    padding: 60px 0;
+}
+
+.contact h2 {
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: 2px solid #256d9b;
+    border-color: #256d9b;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+#form-feedback {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
 
 #search-project {
     width: 80%;
