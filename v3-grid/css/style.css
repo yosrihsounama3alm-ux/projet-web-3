@@ -1,0 +1,260 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #1E3A8A;
+    --secondary: #2563EB;
+    --accent: #FACC15;
+    --background: #F8FAFC;
+    --text: #1E293B;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+body {
+    display: grid;
+    grid-template-areas:
+        "header"
+        "hero"
+        "mission"
+        "projects"
+        "join"
+        "footer";
+    grid-template-columns: 1fr;
+}
+
+.header {
+    grid-area: header;
+}
+
+.hero {
+    grid-area: hero;
+}
+
+.mission {
+    grid-area: mission;
+}
+
+.projects {
+    grid-area: projects;
+}
+
+.join {
+    grid-area: join;
+}
+
+.footer {
+    grid-area: footer;
+}
+
+.header {
+    grid-area: header;
+    background-color: var(--primary);
+    color: white;
+    padding: 15px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.header h1 {
+    font-size: 25px;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-list a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-list a:hover {
+    color: var(--accent);
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--accent);
+    color: var(--primary);
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+.hero {
+    background: linear-gradient(135deg, #1E3A8A, #2563EB);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.mission {
+    padding-top: 70px;
+    padding-bottom: 70px;
+    text-align: center;
+}
+
+.mission h2,
+.projects h2 {
+    font-size: 30px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.projects {
+    padding-top: 50px;
+    padding-bottom: 70px;
+    text-align: center;
+}
+
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.project-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    color: var(--secondary);
+    margin-bottom: 10px;
+}
+
+.join {
+    background-color: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.join h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.footer {
+    background-color: #0F172A;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.dark-mode {
+    background-color: #111827;
+    color: #F9FAFB;
+}
+
+.dark-mode .mission h2,
+.dark-mode .projects h2 {
+    color: #93C5FD;
+}
+
+.dark-mode .project-card {
+    background-color: #1F2937;
+    color: white;
+}
+
+.dark-mode .project-card h3 {
+    color: #93C5FD;
+}
+
+.dark-mode .join {
+    background-color: #1F2937;
+}
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+    }
+
+    .nav-list {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 21px;
+    }
+
+    .nav-list {
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}
