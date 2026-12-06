@@ -193,3 +193,34 @@ if (contactForm) {
     });
 
 }
+
+const themeButton = document.getElementById("theme-toggle");
+if (localStorage.getItem("theme") === "dark") {
+    document.body.classList.add("dark-mode");
+
+    if (themeButton) {
+        themeButton.textContent = "☀️ Mode jour";
+    }
+}
+
+if (themeButton) {
+
+    themeButton.addEventListener("click", function() {
+
+        document.body.classList.toggle("dark-mode");
+
+        if (document.body.classList.contains("dark-mode")) {
+
+            localStorage.setItem("theme", "dark");
+            themeButton.textContent = "☀️ Mode jour";
+
+        } else {
+
+            localStorage.setItem("theme", "light");
+            themeButton.textContent = "🌙 Mode nuit";
+
+        }
+
+    });
+
+}
