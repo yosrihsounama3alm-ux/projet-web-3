@@ -1,0 +1,24 @@
+
+[
+    {
+        "id": 1,
+        "title": "Drone intelligent",
+        "description": "Un drone conçu et programmé pour réaliser des missions automatiquement.",
+        "image": "drone.jpg",
+        "category": "Robotique"
+    },
+    {
+        "id": 2,
+        "title": "Robot suiveur de ligne",
+        "description": "Un robot capable de suivre automatiquement une ligne.",
+        "image": "robot.jpg",
+        "category": "Automatisation"
+    },
+    {
+        "id": 3,
+        "title": "Bras robotique",
+        "description": "Un bras robotisé capable de réaliser différentes tâches.",
+        "image": "bras.jpg",
+        "category": "Mécanique"
+    }
+]
