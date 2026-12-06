@@ -1,0 +1,24 @@
+* [33mcb89586[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfix/footer-mobile[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/feature/v1-traditionnel[m[33m, [m[1;31morigin/dev[m[33m, [m[1;32mmain[m[33m, [m[1;32mfeature/v2-header[m[33m, [m[1;32mfeature/v1-traditionnel[m[33m, [m[1;32mdev[m[33m)[m ajouter image in 4 vs
+* [33m4f8729b[m modify page bootstrap
+* [33ma3bf62c[m ajoute command dans (v4-bootstrap/contact.html et v4-bootstrap/index.html et v4-bootstrap/projects.html)
+* [33m99a02d2[m ajouter style dans  v3-grid/contact.html
+* [33m4da81f2[m ajouter commands dans  M v3-grid/contact.html
+* [33m34cd611[m ajouter commands dans v3-grid/projects.html et style
+* [33ma268219[m .header {
+* [33m9b33f95[m ajouter commands dans v3-grid/index.html
+* [33m32b2e70[m ajouter v2-flexbox/contact.html et style page
+* [33mddf57b3[m ajouter commands in v2-flexbox/projects.html et style page
+* [33mfb3b483[m ajouter style dans  v2-flexbox/index.html
+* [33m526ccf2[m ajouter commands in v2-flexbox/index.html
+* [33mce64bd5[m ajouter botton changer mode dark our nuit (parter 2)
+* [33m5694d8f[m ajouter botton changer mode dark our nuit
+* [33m68d482e[m ajouter script
+* [33mf3a1e8f[m ajouter commands dans v1-traditionnel/css/style.css et style
+* [33maffd009[m ajouter style v1-traditionnel/css/projectshtml dans v1-traditionnel/css/style.css
+* [33m1e7fa03[m ajouter commands dans shared/js/script.js
+* [33m19d1eb3[m ajouter codes dans v1-traditionnel/projects.html
+* [33m7915037[m modify v1-traditionnel/index.html
+* [33m1a4aae1[m after programmer js
+* [33mdf50d89[m star 1
+* [33mcc125ba[m push 1
+* [33mb3dc235[m first commit

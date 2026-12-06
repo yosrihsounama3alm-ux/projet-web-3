@@ -1,0 +1,328 @@
+C:\yosri hsouna developement web\projet-web-3>git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+C:\yosri hsouna developement web\projet-web-3>git branch -a
+* main
+  remotes/origin/main
+
+C:\yosri hsouna developement web\projet-web-3>git switch -c dev
+Switched to a new branch 'dev'
+
+C:\yosri hsouna developement web\projet-web-3>git push -u origin dev
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'dev' on GitHub by visiting:
+remote:      https://github.com/yosrihsounama3alm-ux/projet-web-3/pull/new/dev
+remote:
+To https://github.com/yosrihsounama3alm-ux/projet-web-3.git
+ * [new branch]      dev -> dev
+branch 'dev' set up to track 'origin/dev'.
+
+C:\yosri hsouna developement web\projet-web-3>git branch -a
+* dev
+  main
+  remotes/origin/dev
+  remotes/origin/main
+
+C:\yosri hsouna developement web\projet-web-3>git switch -c feature/v1-traditionnel
+Switched to a new branch 'feature/v1-traditionnel'
+
+C:\yosri hsouna developement web\projet-web-3>git branch
+  dev
+* feature/v1-traditionnel
+  main
+
+C:\yosri hsouna developement web\projet-web-3>git push -u origin feature/v1-traditionnel
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'feature/v1-traditionnel' on GitHub by visiting:
+remote:      https://github.com/yosrihsounama3alm-ux/projet-web-3/pull/new/feature/v1-traditionnel
+remote:
+To https://github.com/yosrihsounama3alm-ux/projet-web-3.git
+ * [new branch]      feature/v1-traditionnel -> feature/v1-traditionnel
+branch 'feature/v1-traditionnel' set up to track 'origin/feature/v1-traditionnel'.
+
+C:\yosri hsouna developement web\projet-web-3>feature/v2-header
+'feature' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\yosri hsouna developement web\projet-web-3>fix/footer-mobilegit switch -c feature/v2-header
+'fix' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\yosri hsouna developement web\projet-web-3>git switch -c feature/v2-header
+Switched to a new branch 'feature/v2-header'
+
+C:\yosri hsouna developement web\projet-web-3>git switch -c fix/footer-mobile
+Switched to a new branch 'fix/footer-mobile'
+
+C:\yosri hsouna developement web\projet-web-3>git log --oneline --all --graph
+* cb89586 (HEAD -> fix/footer-mobile, origin/main, origin/feature/v1-traditionnel, origin/dev, main, feature/v2-header, fea* cb89586 (HEAD -> fix/footer-mobile, origin/main, origin/feature/v1-traditionnel, origin/dev, main, feature/v2-header, feature/v1-traditionnel, dev) ajouter image in 4 vs
+* cb89586 (HEAD -> fix/footer-mobile, origin/main, origin/feature/v1-traditionnel, origin/dev, main, feature/v2-header, feature/v1-traditionnel, dev) ajouter image in 4 vs
+* 4f8729b modify page bootstrap
+* a3bf62c ajoute command dans (v4-bootstrap/contact.html et v4-bootstrap/index.html et v4-bootstrap/projects.html)
+* 99a02d2 ajouter style dans  v3-grid/contact.html
+* 4da81f2 ajouter commands dans  M v3-grid/contact.html
+* 34cd611 ajouter commands dans v3-grid/projects.html et style
+* a268219 .header {
+* 9b33f95 ajouter commands dans v3-grid/index.html
+* 32b2e70 ajouter v2-flexbox/contact.html et style page
+* ddf57b3 ajouter commands in v2-flexbox/projects.html et style page
+* fb3b483 ajouter style dans  v2-flexbox/index.html
+* 526ccf2 ajouter commands in v2-flexbox/index.html
+* ce64bd5 ajouter botton changer mode dark our nuit (parter 2)
+* 5694d8f ajouter botton changer mode dark our nuit
+* 68d482e ajouter script
+* f3a1e8f ajouter commands dans v1-traditionnel/css/style.css et style
+* affd009 ajouter style v1-traditionnel/css/projectshtml dans v1-traditionnel/css/style.css
+* 1e7fa03 ajouter commands dans shared/js/script.js
+* 19d1eb3 ajouter codes dans v1-traditionnel/projects.html
+* 7915037 modify v1-traditionnel/index.html
+* 1a4aae1 after programmer js
+* df50d89 star 1
+* cc125ba push 1
+* b3dc235 first commit
+(END)   
+
+
+
+
+parter 2 /////////
+
+
+
+C:\yosri hsouna developement web\projet-web-3>git status
+On branch feature/accessibility
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   v1-traditionnel/css/style.css
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        cmd.txt
+        tatus
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+C:\yosri hsouna developement web\projet-web-3>git add v1-traditionnel/css/style.css
+
+C:\yosri hsouna developement web\projet-web-3>git commit -m "null"                           
+[feature/accessibility 186a53a] null
+ 1 file changed, 1 insertion(+)
+
+C:\yosri hsouna developement web\projet-web-3>git push -u origin feature/accessibility
+Enumerating objects: 9, done.
+Counting objects: 100% (9/9), done.
+Delta compression using up to 16 threads
+remote: Create a pull request for 'feature/accessibility' on GitHub by visiting:
+remote:      https://github.com/yosrihsounama3alm-ux/projet-web-3/pull/new/feature/accessibility
+remote:
+To https://github.com/yosrihsounama3alm-ux/projet-web-3.git
+ * [new branch]      feature/accessibility -> feature/accessibility
+branch 'feature/accessibility' set up to track 'origin/feature/accessibility'.
+
+C:\yosri hsouna developement web\projet-web-3>git switch dev
+Switched to branch 'dev'
+Your branch is up to date with 'origin/dev'.
+
+C:\yosri hsouna developement web\projet-web-3>
+
+
+
+
+parter 3
+
+
+
+
+
+
+Microsoft Windows [Version 10.0.26300.9974]
+(c) Microsoft Corporation. All rights reserved.
+Switched to a new branch 'feature/footer-mobile'
+
+C:\yosri hsouna developement web\projet-web-3>git status
+On branch feature/footer-mobile
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   v1-traditionnel/css/style.css
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        cmd.txt
+        tatus
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+C:\yosri hsouna developement web\projet-web-3>git status
+On branch feature/footer-mobile
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   v2-flexbox/css/style.css
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        cmd.txt
+        tatus
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+C:\yosri hsouna developement web\projet-web-3>git add v2-flexbox/css/style.css
+
+C:\yosri hsouna developement web\projet-web-3>git commit -m "Ameliorer footer mobile V2"
+[feature/footer-mobile 1ecfe8a] Ameliorer footer mobile V2
+ 1 file changed, 11 insertions(+)
+
+C:\yosri hsouna developement web\projet-web-3>git push -u origin feature/footer-mobile
+Enumerating objects: 9, done.
+Counting objects: 100% (9/9), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (5/5), 531 bytes | 531.00 KiB/s, done.
+Total 5 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
+remote:
+remote: Create a pull request for 'feature/footer-mobile' on GitHub by visiting:
+remote:      https://github.com/yosrihsounama3alm-ux/projet-web-3/pull/new/feature/footer-mobile
+remote:
+To https://github.com/yosrihsounama3alm-ux/projet-web-3.git
+ * [new branch]      feature/footer-mobile -> feature/footer-mobile
+branch 'feature/footer-mobile' set up to track 'origin/feature/footer-mobile'.
+
+C:\yosri hsouna developement web\projet-web-3>git switch dev
+Switched to branch 'dev'
+Your branch is up to date with 'origin/dev'.
+
+C:\yosri hsouna developement web\projet-web-3>git pull origin dev
+remote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 916 bytes | 183.00 KiB/s, done.
+From https://github.com/yosrihsounama3alm-ux/projet-web-3
+ * branch            dev        -> FETCH_HEAD
+   57e2a4e..01aded6  dev        -> origin/dev
+Updating 57e2a4e..01aded6
+Fast-forward
+ v2-flexbox/css/style.css | 11 +++++++++++
+ 1 file changed, 11 insertions(+)
+
+C:\yosri hsouna developement web\projet-web-3>
+
+
+
+
+
+
+parter 4
+
+
+
+
+
+
+
+Microsoft Windows [Version 10.0.26300.9974]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\yosri hsouna developement web\projet-web-3>git tag
+
+C:\yosri hsouna developement web\projet-web-3>git log --oneline --decorate -25
+01aded6 (HEAD -> dev, origin/dev) Merge pull request #2 from yosrihsounama3alm-ux/feature/footer-mobile
+1ecfe8a (origin/feature/footer-mobile, feature/footer-mobile) Ameliorer footer mobile V2
+57e2a4e Confirm merge.#1 from yosrihsounama3alm-ux/feature/accessibility
+186a53a (origin/feature/accessibility, feature/accessibility) null
+cb89586 (origin/main, origin/feature/v1-traditionnel, main, fix/footer-mobile, feature/v2-header, feature/v1-traditionnel) ajouter image in 4 vs
+4f8729b modify page bootstrap
+a3bf62c ajoute command dans (v4-bootstrap/contact.html et v4-bootstrap/index.html et v4-bootstrap/projects.html)
+99a02d2 ajouter style dans  v3-grid/contact.html
+4da81f2 ajouter commands dans  M v3-grid/contact.html
+34cd611 ajouter commands dans v3-grid/projects.html et style
+a268219 .header {
+9b33f95 ajouter commands dans v3-grid/index.html
+32b2e70 ajouter v2-flexbox/contact.html et style page
+ddf57b3 ajouter commands in v2-flexbox/projects.html et style page
+fb3b483 ajouter style dans  v2-flexbox/index.html
+526ccf2 ajouter commands in v2-flexbox/index.html
+ce64bd5 ajouter botton changer mode dark our nuit (parter 2)
+5694d8f ajouter botton changer mode dark our nuit
+68d482e ajouter script
+f3a1e8f ajouter commands dans v1-traditionnel/css/style.css et style
+affd009 ajouter style v1-traditionnel/css/projectshtml dans v1-traditionnel/css/style.css
+1e7fa03 ajouter commands dans shared/js/script.js
+19d1eb3 ajouter codes dans v1-traditionnel/projects.html
+7915037 modify v1-traditionnel/index.html
+1a4aae1 after programmer js
+
+C:\yosri hsouna developement web\projet-web-3>git tag v1.0-traditionnel f3a1e8f
+
+C:\yosri hsouna developement web\projet-web-3>git tag 
+v1.0-traditionnel
+
+
+
+
+
+
+
+
+
+
+parterr 5
+
+
+
+
+
+
+Microsoft Windows [Version 10.0.26300.9974]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\yosri hsouna developement web\projet-web-3>git tag v2.0-flexbox 32b2e70
+
+C:\yosri hsouna developement web\projet-web-3>git tag v3.0-grid 99a02d2
+
+C:\yosri hsouna developement web\projet-web-3>git tag v4.0-bootstrap 4f8729b
+
+C:\yosri hsouna developement web\projet-web-3>git tag v1.0.0 01aded6
+
+C:\yosri hsouna developement web\projet-web-3>git tag
+v1.0-traditionnel
+v1.0.0
+v2.0-flexbox
+v3.0-grid
+v4.0-bootstrap
+C:\yosri hsouna developement web\projet-web-3>git push origin --tags
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/yosrihsounama3alm-ux/projet-web-3.git
+ * [new tag]         v1.0-traditionnel -> v1.0-traditionnel
+ * [new tag]         v1.0.0 -> v1.0.0
+ * [new tag]         v2.0-flexbox -> v2.0-flexbox
+ * [new tag]         v3.0-grid -> v3.0-grid
+ * [new tag]         v4.0-bootstrap -> v4.0-bootstrap
+
+C:\yosri hsouna developement web\projet-web-3>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+ parter 6
+
+
+
+
+
+
+
+C:\yosri hsouna developement web\projet-web-3>git rev-list --count dev
+28
