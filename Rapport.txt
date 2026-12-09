@@ -1,0 +1,309 @@
+RAPPORT DE PROJET
+
+CLUB ROBOTIQUE CAMPUS
+
+Atelier Développement Web 1
+
+Année universitaire : 2026–2027
+
+Établissement : Institut Supérieur des Études Technologiques de Kélibia (ISET Kélibia)
+
+Département : Technologie de l'Informatique
+
+Niveau : 1ère année – Tronc Commun
+
+Encadrante : Mme BEN ABDALLAH FATMA
+
+Réalisé par :
+
+- Yosri Hsouna
+- Nom du deuxième membre : …………………………
+
+---
+
+Remerciements
+
+Nous tenons à remercier notre enseignante, Mme BEN ABDALLAH FATMA, pour son accompagnement, ses conseils et ses orientations tout au long de la réalisation de ce projet.
+
+Nous remercions également toutes les personnes qui ont contribué, directement ou indirectement, à la réalisation de ce travail.
+
+Ce projet nous a permis d'améliorer nos compétences en développement web et de mettre en pratique les connaissances acquises durant les séances de cours et de travaux pratiques.
+
+Sommaire
+
+1. Introduction générale
+2. Présentation du projet
+3. Objectifs du projet
+4. Analyse et conception
+5. Technologies utilisées
+6. Organisation des fichiers
+7. Réalisation des quatre versions
+8. Gestion du contenu et interactivité
+9. Gestion du projet avec Git et GitHub
+10. Tests et vérifications
+11. Difficultés rencontrées
+12. Conclusion générale
+13. Perspectives d'amélioration
+
+Chapitre 1 : Introduction générale
+
+Le développement web est un domaine essentiel de l'informatique. Il permet de concevoir et de réaliser des sites web interactifs, accessibles et adaptés aux différents appareils.
+
+Dans le cadre de l'atelier Développement Web 1, nous avons réalisé un projet intitulé « Club Robotique Campus ».
+
+Ce projet consiste à développer un site web destiné à présenter un club universitaire spécialisé dans la robotique, ses activités et ses différents projets.
+
+Une partie importante du travail consiste à réaliser quatre versions du même site en utilisant différentes techniques de mise en page : CSS traditionnel, Flexbox, Grid et Bootstrap.
+
+Ce travail nous a permis de mettre en pratique les langages HTML, CSS et JavaScript, ainsi que les outils de gestion de versions.
+
+Chapitre 2 : Présentation du projet
+
+2.1 Définition
+
+Club Robotique Campus est un site web universitaire qui a pour objectif de présenter un club de robotique et de mettre en valeur ses activités et ses réalisations.
+
+Le site est organisé autour de trois pages principales :
+
+- Page d'accueil : présentation générale du club.
+- Page des projets : présentation des différents projets robotiques.
+- Page contact : espace destiné à faciliter la communication avec les visiteurs.
+
+2.2 Public cible
+
+Le site est principalement destiné aux étudiants, aux passionnés de robotique et aux personnes intéressées par les nouvelles technologies.
+
+2.3 Besoin du projet
+
+Le projet répond au besoin de disposer d'une interface web claire et organisée permettant de présenter les activités d'un club universitaire.
+
+Chapitre 3 : Objectifs du projet
+
+Les principaux objectifs sont :
+
+- Maîtriser les bases du HTML5.
+- Appliquer les propriétés CSS3.
+- Comprendre les différentes techniques de mise en page.
+- Utiliser JavaScript pour ajouter de l'interactivité.
+- Organiser les données avec le format JSON.
+- Créer une interface responsive.
+- Apprendre à utiliser Git et GitHub.
+- Développer l'esprit de collaboration et le travail en binôme.
+
+Chapitre 4 : Analyse et conception
+
+4.1 Architecture générale
+
+Le projet repose sur une architecture organisée en plusieurs dossiers.
+
+Un dossier partagé contient les ressources communes aux différentes versions du site.
+
+Les quatre autres dossiers représentent les différentes méthodes de réalisation.
+
+4.2 Pages principales
+
+Page d'accueil (index.html)
+
+Cette page constitue le point d'entrée du site. Elle présente le club et permet aux visiteurs d'accéder aux autres pages.
+
+Page des projets (projects.html)
+
+Cette page présente les différents projets robotiques à travers des contenus organisés et des éléments visuels.
+
+Page de contact (contact.html)
+
+Cette page permet aux visiteurs de consulter les informations de contact et d'accéder à l'espace de communication du club.
+
+Chapitre 5 : Technologies utilisées
+
+Technologie| Utilisation
+HTML5| Structure des pages web
+CSS3| Mise en forme et design
+JavaScript| Interactivité
+JSON| Organisation des données des projets
+Bootstrap 5| Mise en page responsive
+Git| Gestion des versions
+GitHub| Hébergement du dépôt et collaboration
+Visual Studio Code| Environnement de développement
+
+Chapitre 6 : Organisation des fichiers
+
+Le projet est organisé de la manière suivante :
+
+projet-web-3/
+│
+├── shared/
+│   ├── data/
+│   │   └── projects.json
+│   │
+│   ├── images/
+│   │   ├── bras.jpg
+│   │   ├── drone.jpg
+│   │   └── robot.jpg
+│   │
+│   └── js/
+│       └── script.js
+│
+├── v1-traditionnel/
+│   ├── index.html
+│   ├── projects.html
+│   └── contact.html
+│
+├── v2-flexbox/
+│   ├── index.html
+│   ├── projects.html
+│   └── contact.html
+│
+├── v3-grid/
+│   ├── index.html
+│   ├── projects.html
+│   └── contact.html
+│
+├── v4-bootstrap/
+│   ├── index.html
+│   ├── projects.html
+│   └── contact.html
+│
+├── .gitignore
+├── README.md
+└── bush.bat
+
+Cette organisation permet de séparer les différentes versions tout en partageant les mêmes ressources.
+
+Chapitre 7 : Réalisation des quatre versions
+
+L'une des principales caractéristiques du projet est la réalisation de quatre versions différentes d'un même site web.
+
+7.1 Version 1 : CSS traditionnel
+
+Cette première version utilise les techniques classiques de positionnement et de mise en page en CSS.
+
+Elle permet de comprendre les bases de la disposition des éléments dans une page web.
+
+Objectif : maîtriser les propriétés CSS classiques et comprendre le fonctionnement de la mise en page traditionnelle.
+
+7.2 Version 2 : Flexbox
+
+La deuxième version utilise CSS Flexbox.
+
+Flexbox permet d'organiser les éléments horizontalement ou verticalement et de contrôler leur alignement et leur répartition.
+
+Objectif : faciliter la création de mises en page flexibles et adaptatives.
+
+7.3 Version 3 : CSS Grid
+
+La troisième version utilise CSS Grid.
+
+Cette technique permet de créer des mises en page structurées en lignes et en colonnes.
+
+Objectif : organiser efficacement les différentes sections du site.
+
+7.4 Version 4 : Bootstrap
+
+La quatrième version utilise le framework Bootstrap 5.
+
+Bootstrap propose des composants et un système de grille qui facilitent la création d'interfaces web responsives.
+
+Objectif : développer rapidement une interface adaptée aux différentes tailles d'écran.
+
+Chapitre 8 : Gestion du contenu et interactivité
+
+8.1 Utilisation du fichier JSON
+
+Le projet contient un fichier "projects.json" permettant de structurer les informations relatives aux projets.
+
+L'utilisation de JSON permet de séparer les données du code HTML et de faciliter leur organisation.
+
+8.2 Utilisation de JavaScript
+
+Le fichier "script.js" regroupe les fonctionnalités JavaScript partagées entre les différentes versions.
+
+Cette organisation permet d'éviter la répétition du même code et de faciliter la maintenance du projet.
+
+8.3 Ressources visuelles
+
+Les images sont regroupées dans le dossier "shared/images/".
+
+Cette méthode permet de réutiliser les mêmes ressources dans les quatre versions.
+
+Chapitre 9 : Gestion du projet avec Git et GitHub
+
+Durant la réalisation du projet, nous avons utilisé Git pour suivre les modifications et gérer les différentes versions du code source.
+
+GitHub nous a permis d'héberger le projet et de conserver son historique.
+
+Les principales opérations utilisées sont :
+
+- "git init" : initialisation du dépôt.
+- "git add" : ajout des fichiers.
+- "git commit" : enregistrement des modifications.
+- "git branch" : gestion des branches.
+- "git merge" : fusion des modifications.
+- "git push" : envoi des modifications vers GitHub.
+- "git pull" : récupération des modifications.
+
+Nous avons également utilisé des branches pour organiser le développement des différentes fonctionnalités et versions.
+
+Lien du dépôt GitHub :
+
+https://github.com/yosrihsounama3alm-ux/projet-web-3
+
+Chapitre 10 : Tests et vérifications
+
+Après la réalisation des différentes versions, plusieurs vérifications sont nécessaires afin de garantir le bon fonctionnement du site.
+
+Les vérifications concernent notamment :
+
+- L'ouverture correcte des trois pages.
+- Le fonctionnement de la navigation.
+- Le chargement des images.
+- L'affichage des données des projets.
+- Le fonctionnement des scripts JavaScript.
+- L'adaptation de l'interface aux différentes tailles d'écran.
+- La cohérence de l'affichage dans les quatre versions.
+
+Ces tests permettent d'identifier les erreurs et d'améliorer la qualité du site.
+
+Chapitre 11 : Difficultés rencontrées
+
+Au cours de la réalisation du projet, plusieurs difficultés techniques peuvent se présenter :
+
+- L'organisation des fichiers et des dossiers.
+- La gestion des chemins relatifs des images.
+- La différence entre les techniques Flexbox et Grid.
+- L'adaptation du design aux différents écrans.
+- La gestion des branches et des conflits avec Git.
+- La réutilisation des ressources communes.
+
+La résolution de ces difficultés nous a permis d'améliorer notre compréhension des technologies web et de développer notre capacité à résoudre des problèmes techniques.
+
+Chapitre 12 : Conclusion générale
+
+La réalisation du projet Club Robotique Campus représente une expérience importante dans notre apprentissage du développement web.
+
+Ce projet nous a permis de mettre en pratique les connaissances acquises en HTML, CSS et JavaScript, ainsi que de découvrir différentes méthodes de conception des interfaces web.
+
+La réalisation des quatre versions nous a permis de mieux comprendre les avantages et les particularités du CSS traditionnel, de Flexbox, de Grid et de Bootstrap.
+
+De plus, l'utilisation de Git et GitHub nous a permis de découvrir les principes de la gestion de versions et du travail collaboratif.
+
+En conclusion, ce projet constitue une étape importante dans le développement de nos compétences techniques et dans notre formation en Technologie de l'Informatique.
+
+Chapitre 13 : Perspectives d'amélioration
+
+Pour les prochaines évolutions du projet, plusieurs améliorations peuvent être envisagées :
+
+- Ajouter une galerie de photos des activités du club.
+- Améliorer les animations et les transitions.
+- Ajouter de nouvelles fonctionnalités interactives.
+- Améliorer l'accessibilité du site.
+- Ajouter une interface d'administration.
+- Développer un système de gestion dynamique des projets.
+
+Ces améliorations permettraient de rendre le site plus complet, plus moderne et plus facile à utiliser.
+
+---
+
+Fin du rapport
+
+Club Robotique Campus – Année universitaire 2026–2027
